@@ -8,11 +8,14 @@
 <p>Application is also able to display images in System.Windows.Forms.DataGridView.</p>
 <p>Database is located in "bin/debug/app_data" folder.</p>
 <p>
-  How to run application: <br/>
-  1. Microsoft Visual Studio 2022 IDE. <br/>
-  2. Double click "proj_store_image4.sln" to open project. <br/>
-  3. Select "Start" button.
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "proj_store_image4.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
 </p>
+
 
   
 
