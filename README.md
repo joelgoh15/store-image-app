@@ -1,5 +1,5 @@
 ## About
-<p>An app that can be used to store and delete images.</p>
+<p>An app that can be used to store and delete images as type Varbinary(max) in MSSQL database.</p>
 <p>Desktop application in C#.</p>
 <p>Used SQL and T-SQL to interact with database.</p>
 <p>Image file uploaded to application is not kept as image file in a folder.</p>
